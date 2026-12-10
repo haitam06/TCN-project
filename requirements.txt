@@ -13,3 +13,5 @@ word2number==1.1
 transformers
 sentencepiece
 sacremoses
+torch
+streamlit
