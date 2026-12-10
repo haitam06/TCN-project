@@ -52,3 +52,10 @@ print([r["value"] for r in source] == [r["value"] for r in target])   # True
 - Dates and units are left unchanged.
 - Currencies are reformatted but not converted (no exchange rates).
 - `1.500` in French is read as 1500 (ambiguous by nature).
+
+
+## Interface
+
+```bash
+python -m streamlit run app.py --theme.base light
+```
